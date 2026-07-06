@@ -1,0 +1,8 @@
+START
+  INPUT Hourly Rate
+  INPUT Hours Worked
+  INPUT Overtime Hours
+
+  Gross Pay = Hourly Rate X Hours Worked X Overtime Hours
+  DISPLAY Total Gross Pay
+END

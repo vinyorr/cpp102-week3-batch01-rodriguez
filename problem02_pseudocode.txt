@@ -1,0 +1,7 @@
+START
+  
+  INPUT Length
+  INPUT Width
+  PROCESS Area = Length X Width
+  DISPLAY Garden Plot Area
+END

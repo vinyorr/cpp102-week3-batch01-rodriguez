@@ -1,0 +1,7 @@
+START
+
+  INPUT num1
+  INPUT num2
+  PROCESS Total Snack Money = num1 + num2
+  DISPLAY Total Snack Money
+END

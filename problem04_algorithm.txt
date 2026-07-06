@@ -1,0 +1,8 @@
+Step 1: Start.
+Step 2: Ask the student to INPUT quiz 1 score. Store it as Quiz 1.
+Step 3: Ask the student to INPUT quiz 2 score. Store it as Quiz 2.
+Step 4: Ask the student to INPUT quiz 3 score. Store it as Quiz 3.
+Step 5: Compute the Total Score.
+Step 6: Compute Total Score ÷ 3.
+Step 7: Display the Average.
+Step 8: End.

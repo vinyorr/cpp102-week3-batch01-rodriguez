@@ -1,0 +1,6 @@
+Step 1: Start.
+Step 2: Ask the working student to INPUT works hourly rate. Store it as Hourly Rate.
+Step 3: Ask the working student to INPUT number of hours worked. Store it as Hours Worked.
+Step 4: Compute Gross Pay = Hourly Rate X Hours Worked.
+Step 5: Display Total Gross Pay.
+Step 6: End.

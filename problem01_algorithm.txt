@@ -1,0 +1,6 @@
+Step 1: Start.
+Step 2: Ask Andrei to input the first number. Store it as num1.
+Step 3: Ask Andrei to input the second number. Store it as num2.
+Step 4: Compute Total Snack Money = num1 + num2.
+Step 5: Display Total Snack Money.
+Step 6: End.

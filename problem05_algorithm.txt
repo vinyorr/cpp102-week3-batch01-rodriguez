@@ -1,0 +1,19 @@
+Step 1: Start.
+Step 2: Ask the student to INPUT first item. Store it as Item A.
+Step 3: Ask the student to INPUT second item. Store it as Item B.
+Step 4: Ask the student to INPUT third item. Store it as Item C.
+Step 5: Ask the student to INPUT first item price. Store it as Price A.
+Step 6: Ask the student to INPUT second item price. Store it as Price B.
+Step 7: Ask the student to INPUT third item price. Store it as Price C.
+Step 8: Ask the student to INPUT first item quantity. Store it as Quantity A.
+Step 9: Ask the student to INPUT second item quantity. Store it as Quantity B.
+Step 10: Ask the student to INPUT third item quantity. Store it as Quantity C.
+Step 11: Compute Total Price A = Price A X Quantity A.
+Step 12: Display Total Price A.
+Step 13: Compute Total Price B = Price B X Quantity B.
+Step 14: Display Total Price B.
+Step 15: Compute Total Price C = Price C X Quantity C.
+Step 16: Display Total Price C.
+Step 17: Compute Total Bill = Total Price A + Total Price B + Total Price C.
+Step 18: Display Total Bill.
+Step 19: End.

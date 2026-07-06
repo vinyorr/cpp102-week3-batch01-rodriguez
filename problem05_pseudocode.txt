@@ -1,0 +1,24 @@
+START
+  INPUT Items
+  INPUT Item A
+  INPUT Item B
+  INPUT Item C
+
+  INPUT Price A
+  INPUT Price B
+  INPUT Price C
+  
+  INPUT Quantity A
+  INPUT Quantity B
+  INPUT Quantity C
+
+   Total Price A = Price A X Quantity A
+   Total Price B = Price B X Quantity B
+   Total Price C = Price C X Quantity C
+  DISPLAY Total Price A
+  DISPLAY Total Price B
+  DISPLAY Total Price C
+
+   Total Bill = Total Price A + Total Price B + Total Price C
+  DISPLAY Total Bill
+END

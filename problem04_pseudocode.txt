@@ -1,0 +1,10 @@
+START
+   
+  INPUT Quiz 1
+  INPUT Quiz 2
+  INPUT Quiz 3
+
+  Average = Total Score ÷ 3
+
+  OUTPUT "Average =", Average
+END

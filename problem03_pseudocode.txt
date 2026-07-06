@@ -1,0 +1,7 @@
+START
+
+  INPUT Hourly Rate
+  INPUT Hours Worked
+  PROCESS Gross Pay = Hourly Rate X Hours Worked
+  DISPLAY Total Gross Pay
+END

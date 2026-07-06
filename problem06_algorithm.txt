@@ -1,0 +1,7 @@
+Step 1: Start. 
+Step 2: Ask the employee to INPUT hourly rate. Store it as Hourly Rate.
+Step 3: Ask the employee to INPUT number of hours worked. Store it as Hours Worked.
+Step 4: Ask the employee to INPUT number of overtime hours. Store it as Overtime Hours.
+Step 5 Compute Gross Pay = Hourly Rate X Hours Worked X Overtime Hours.
+Step 6: Display Total Gross Pay.
+Step 7: End.

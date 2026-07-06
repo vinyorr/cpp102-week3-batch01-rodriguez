@@ -1,0 +1,6 @@
+Step 1: Start.
+Step 2: Ask the user to INPUT Length of the garden plot. Store it as Length.
+Step 3: Ask the user to INPUT Width of the garden plot. Store it as Width.
+Step 4: Compute Area = Length X Width.
+Step 5: Display Garden Plot Area.
+Step 6: End.
